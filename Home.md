@@ -1,3 +1,3 @@
 Welcome to the null wiki!
 
-Link:
+Link: https://www.productplan.com/glossary/planning-poker/
